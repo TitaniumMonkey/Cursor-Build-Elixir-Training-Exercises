@@ -1,0 +1,21 @@
+# Elixir
+/_build
+/deps
+/cover
+*.beam
+*.ez
+*.log
+.DS_Store
+erl_crash.dump
+.elixir_ls
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
